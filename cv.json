@@ -1,0 +1,97 @@
+{
+  "personal": {
+    "name": "Serghei Pascal",
+    "title": null,
+    "phone": "+43 677 617 55 832",
+    "email": "pascalserghei1985@gmail.com",
+    "birthdate": "02.10.1985",
+    "nationality": "Rumänien",
+    "location": "1120 Wien, AT",
+    "photo": null,
+    "portfolio": true
+  },
+  "skills": [
+    "CSS", "HTML5", "C#", "JavaScript", "SQL",
+    "Python", "Figma", "Maui", "TailwindCSS", "Bootstrap"
+  ],
+  "languages": [
+    { "language": "Rumänisch", "level": "Muttersprache" },
+    { "language": "Russisch", "level": "Muttersprache" },
+    { "language": "Italienisch", "level": "B1" },
+    { "language": "Deutsch", "level": "B2" },
+    { "language": "Englisch", "level": "B1" }
+  ],
+  "experience": [
+    {
+      "title": "Abfertigungsarbeiter",
+      "period": "03.2026–present",
+      "company": "Flughafen Wien AG, Wien",
+      "details": [
+        "Be- und Entladung von Flugzeugen (Gepäck und Fracht)",
+        "Bedienung von Abfertigungsgeräten und Fahrzeugen am Vorfeld",
+        "Rangieren und Positionieren von Gepäck auf Förderbändern",
+        "Einhaltung von Sicherheits- und Qualitätsstandards im Flughafenbetrieb"
+      ]
+    },
+    {
+      "title": "Sicherheitsmitarbeiter / Fahrer",
+      "period": "08.2025–01.2026",
+      "company": "PDS Security, Wien",
+      "details": [
+        "Personenschutz und Sicherheitsdienst bei Veranstaltungen",
+        "Transport von Mitarbeitern zu Veranstaltungsorten"
+      ]
+    },
+    {
+      "title": "Berufliche Neuorientierung",
+      "period": "2021–2022",
+      "company": null,
+      "details": [
+        "Autodidaktische Weiterbildung in Webentwicklung",
+        "JavaScript, HTML, CSS – Online-Ausbildung mit Zertifikat"
+      ]
+    },
+    {
+      "title": "LKW-Fahrer",
+      "period": "2013–2021",
+      "companies": [
+        "Bäko Österreich e.Gen, 1230 Wien",
+        "BAKU TRANS Transport GmbH, 1230 Wien"
+      ],
+      "details": []
+    },
+    {
+      "title": "Speditionsfahrer",
+      "period": "2009–2013",
+      "company": "Bartolinni, Ferrara, Italien",
+      "details": []
+    },
+    {
+      "title": "Vorarbeiter",
+      "period": "2003–2009",
+      "company": "Novostroy (Baufirma), Moskau, Russland",
+      "details": []
+    }
+  ],
+  "education": [
+    {
+      "title": "Lehre zum Web/App Entwickler (LAP)",
+      "period": "2022–2024",
+      "institution": "BBRZ GmbH, 1110 Wien",
+      "details": [
+        "Programmierung mit C# (ASP.Net Core, Maui)",
+        "Webdesign (JavaScript, HTML, CSS, Bootstrap)",
+        "Datenbanken (MSSQL)",
+        "Systemtechnik / Netzwerktechnik",
+        "3,5 monatiges Praktikum bei Dao Pay GmbH, 1190 Wien"
+      ]
+    },
+    {
+      "title": "Englisch und Wirtschaftsenglisch B1",
+      "period": "2025",
+      "institution": "bfi, 1120 Wien",
+      "details": []
+    }
+  ],
+  "projects": []
+}
